@@ -7,16 +7,41 @@
     <link>https://datatracker.ietf.org/doc/recent</link>
     <atom:link href="https://ebiebievidence.github.io/feeds/feeds/ietfdrafts.xml" rel="self"/>
     <description><![CDATA[IETF Internet Drafts]]></description>
-    <lastBuildDate>Fri, 04 Dec 2026 01:03:41 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:42:38 +0000</lastBuildDate>
     
     <item>
-      <title><![CDATA[Key Transparency Architecture]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-keytrans-architecture/</link>
+      <title><![CDATA[Bundle Protocol Security (BPSec) COSE Context]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</link>
       
       <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-keytrans-architecture"></div>
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-dtn-bpsec-cose">
+<a href="/doc/draft-ietf-dtn-bpsec-cose/ballotpopup/1253660/?ballot_edit_return_point=/doc/recent/" data-bs-toggle="modal" data-bs-target="#modal-1253660" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<tr>
+<td class="position-yes"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+</tr>
+<tr>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+</tr>
+<tr>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-empty"></td>
+</tr>
+</tbody></table>
+<div id="modal-1253660" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
+</div>
     
-        Approved-announcement to be sent::AD Followup
+        IESG Evaluation
         
         
         
@@ -25,7 +50,7 @@
         
         
             <br>
-            IESG telechat: 2026-12-03
+            IESG telechat: 2027-01-07
         
         
             
@@ -39,28 +64,16 @@
                 
             
         
-        Informational
+        Proposed Standard
         
         
             <br>
             Reviews:
             
                 
-                    <span title="SECDIR IETF Last Call review of draft-ietf-keytrans-architecture-10: Has Issues" class="badge rounded-pill text-bg-warning">
+                    <span title="GENART IETF Last Call review of draft-ietf-dtn-bpsec-cose-20: Ready with Nits" class="badge rounded-pill text-bg-success">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-secdir-lc-eastlake-2026-10-23/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-keytrans-architecture-10: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-genart-lc-mishra-2026-11-01/">
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-dtn-bpsec-cose-20-genart-lc-knodel-2026-12-03/">
                         genart
                         
                             IETF Last Call
@@ -70,10 +83,10 @@
 
             
                 
-                    <span title="ARTART IETF Last Call review of draft-ietf-keytrans-architecture-10: Almost Ready" class="badge rounded-pill text-bg-info">
+                        <span title="Incomplete, due 2026-12-02" class="badge rounded-pill text-bg-secondary">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-artart-lc-yao-2026-10-12/">
-                        artart
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-dtn-bpsec-cose/reviewrequest/25290/">
+                        secdir
                         
                             IETF Last Call
                         
@@ -87,7 +100,7 @@
             <br>
             Action Holder:
             
-                <span><a title="Responsible AD" href="/person/debcooley1@gmail.com">Deb Cooley</a> <a href="mailto:debcooley1%40gmail.com" aria-label="Compose email to debcooley1@gmail.com" title="Compose email to debcooley1@gmail.com">
+                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
                 <i class="bi bi-envelope"></i></a></span>
             
         
@@ -95,9 +108,34 @@
     
 ]]></description>
       <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-keytrans-architecture"></div>
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-dtn-bpsec-cose">
+<a href="/doc/draft-ietf-dtn-bpsec-cose/ballotpopup/1253660/?ballot_edit_return_point=/doc/recent/" data-bs-toggle="modal" data-bs-target="#modal-1253660" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<tr>
+<td class="position-yes"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+</tr>
+<tr>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+</tr>
+<tr>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-empty"></td>
+</tr>
+</tbody></table>
+<div id="modal-1253660" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
+</div>
     
-        Approved-announcement to be sent::AD Followup
+        IESG Evaluation
         
         
         
@@ -106,7 +144,7 @@
         
         
             <br>
-            IESG telechat: 2026-12-03
+            IESG telechat: 2027-01-07
         
         
             
@@ -120,28 +158,16 @@
                 
             
         
-        Informational
+        Proposed Standard
         
         
             <br>
             Reviews:
             
                 
-                    <span title="SECDIR IETF Last Call review of draft-ietf-keytrans-architecture-10: Has Issues" class="badge rounded-pill text-bg-warning">
+                    <span title="GENART IETF Last Call review of draft-ietf-dtn-bpsec-cose-20: Ready with Nits" class="badge rounded-pill text-bg-success">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-secdir-lc-eastlake-2026-10-23/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-keytrans-architecture-10: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-genart-lc-mishra-2026-11-01/">
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-dtn-bpsec-cose-20-genart-lc-knodel-2026-12-03/">
                         genart
                         
                             IETF Last Call
@@ -151,10 +177,10 @@
 
             
                 
-                    <span title="ARTART IETF Last Call review of draft-ietf-keytrans-architecture-10: Almost Ready" class="badge rounded-pill text-bg-info">
+                        <span title="Incomplete, due 2026-12-02" class="badge rounded-pill text-bg-secondary">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-artart-lc-yao-2026-10-12/">
-                        artart
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-dtn-bpsec-cose/reviewrequest/25290/">
+                        secdir
                         
                             IETF Last Call
                         
@@ -168,14 +194,148 @@
             <br>
             Action Holder:
             
-                <span><a title="Responsible AD" href="/person/debcooley1@gmail.com">Deb Cooley</a> <a href="mailto:debcooley1%40gmail.com" aria-label="Compose email to debcooley1@gmail.com" title="Compose email to debcooley1@gmail.com">
+                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
                 <i class="bi bi-envelope"></i></a></span>
             
         
         
     
 ]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-keytrans-architecture/</guid>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</guid>
+      
+    </item>
+    
+    <item>
+      <title><![CDATA[Composite ML-KEM for use in X.509 Public Key Infrastructure]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-lamps-pq-composite-kem"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-lamps-pq-composite-kem">Awaiting Editor Assignment</a>
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-lamps-pq-composite-kem-18: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-lamps-pq-composite-kem-18-secdir-lc-dunbar-2026-08-13/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-lamps-pq-composite-kem-18: Almost Ready" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-lamps-pq-composite-kem-18-genart-lc-sarikaya-2026-07-27/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-lamps-pq-composite-kem"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-lamps-pq-composite-kem">Awaiting Editor Assignment</a>
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-lamps-pq-composite-kem-18: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-lamps-pq-composite-kem-18-secdir-lc-dunbar-2026-08-13/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-lamps-pq-composite-kem-18: Almost Ready" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-lamps-pq-composite-kem-18-genart-lc-sarikaya-2026-07-27/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-lamps-pq-composite-kem/</guid>
       
     </item>
     
@@ -185,7 +345,7 @@
       
       <description><![CDATA[
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-netconf-distributed-notif">
-<a href="/doc/draft-ietf-netconf-distributed-notif/ballotpopup/1231107/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1231107" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<a href="/doc/draft-ietf-netconf-distributed-notif/ballotpopup/1231107/?ballot_edit_return_point=/doc/recent/" data-bs-toggle="modal" data-bs-target="#modal-1231107" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
 <tr>
 <td class="position-yes"></td>
 <td class="position-yes"></td>
@@ -211,7 +371,7 @@
 <div id="modal-1231107" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
 </div>
     
-        IESG Evaluation::Revised I-D Needed
+        IESG Evaluation::AD Followup
         
         
         
@@ -349,21 +509,9 @@
         
         
             <br>
-            Action Holders:
+            Action Holder:
             
-                <span><a title="Author" href="/person/zhoutianran@huawei.com">Tianran Zhou</a> <a href="mailto:zhoutianran%40huawei.com" aria-label="Compose email to zhoutianran@huawei.com" title="Compose email to zhoutianran@huawei.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/zhengguangying@huawei.com">Guangying Zheng</a> <a href="mailto:zhengguangying%40huawei.com" aria-label="Compose email to zhengguangying@huawei.com" title="Compose email to zhengguangying@huawei.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/evoit@cisco.com">Eric Voit</a> <a href="mailto:evoit%40cisco.com" aria-label="Compose email to evoit@cisco.com" title="Compose email to evoit@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/thomas.graf@swisscom.com">Thomas Graf</a> <a href="mailto:thomas.graf%40swisscom.com" aria-label="Compose email to thomas.graf@swisscom.com" title="Compose email to thomas.graf@swisscom.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/pierre.francois@insa-lyon.fr">Pierre Francois</a> <a href="mailto:pierre.francois%40insa-lyon.fr" aria-label="Compose email to pierre.francois@insa-lyon.fr" title="Compose email to pierre.francois@insa-lyon.fr">
+                <span><a title="Responsible AD" href="/person/mjethanandani@gmail.com">Mahesh Jethanandani</a> <a href="mailto:mjethanandani%40gmail.com" aria-label="Compose email to mjethanandani@gmail.com" title="Compose email to mjethanandani@gmail.com">
                 <i class="bi bi-envelope"></i></a></span>
             
         
@@ -372,7 +520,7 @@
 ]]></description>
       <content:encoded><![CDATA[
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-netconf-distributed-notif">
-<a href="/doc/draft-ietf-netconf-distributed-notif/ballotpopup/1231107/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1231107" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<a href="/doc/draft-ietf-netconf-distributed-notif/ballotpopup/1231107/?ballot_edit_return_point=/doc/recent/" data-bs-toggle="modal" data-bs-target="#modal-1231107" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
 <tr>
 <td class="position-yes"></td>
 <td class="position-yes"></td>
@@ -398,7 +546,7 @@
 <div id="modal-1231107" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
 </div>
     
-        IESG Evaluation::Revised I-D Needed
+        IESG Evaluation::AD Followup
         
         
         
@@ -536,21 +684,9 @@
         
         
             <br>
-            Action Holders:
+            Action Holder:
             
-                <span><a title="Author" href="/person/zhoutianran@huawei.com">Tianran Zhou</a> <a href="mailto:zhoutianran%40huawei.com" aria-label="Compose email to zhoutianran@huawei.com" title="Compose email to zhoutianran@huawei.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/zhengguangying@huawei.com">Guangying Zheng</a> <a href="mailto:zhengguangying%40huawei.com" aria-label="Compose email to zhengguangying@huawei.com" title="Compose email to zhengguangying@huawei.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/evoit@cisco.com">Eric Voit</a> <a href="mailto:evoit%40cisco.com" aria-label="Compose email to evoit@cisco.com" title="Compose email to evoit@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/thomas.graf@swisscom.com">Thomas Graf</a> <a href="mailto:thomas.graf%40swisscom.com" aria-label="Compose email to thomas.graf@swisscom.com" title="Compose email to thomas.graf@swisscom.com">
-                <i class="bi bi-envelope"></i></a></span>,
-            
-                <span><a title="Author" href="/person/pierre.francois@insa-lyon.fr">Pierre Francois</a> <a href="mailto:pierre.francois%40insa-lyon.fr" aria-label="Compose email to pierre.francois@insa-lyon.fr" title="Compose email to pierre.francois@insa-lyon.fr">
+                <span><a title="Responsible AD" href="/person/mjethanandani@gmail.com">Mahesh Jethanandani</a> <a href="mailto:mjethanandani%40gmail.com" aria-label="Compose email to mjethanandani@gmail.com" title="Compose email to mjethanandani@gmail.com">
                 <i class="bi bi-envelope"></i></a></span>
             
         
@@ -562,14 +698,22 @@
     </item>
     
     <item>
-      <title><![CDATA[MPLS Network Actions for In Situ Operations, Administration, and Maintenance (IOAM)]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/</link>
+      <title><![CDATA[Best Practices for Operating Resource Public Key Infrastructure (RPKI) Publication Services]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-publication-server-bcp/</link>
       
       <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mpls-mna-ioam"></div>
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-sidrops-publication-server-bcp"></div>
     
-        Approved-announcement to be sent::AD Followup
+        IESG: RFC Ed Queue
         
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-sidrops-publication-server-bcp">Awaiting Reference Checker, formatting</a>
+            
         
         
         
@@ -577,7 +721,226 @@
         
         
             <br>
-            IESG telechat: 2026-12-03
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Best Current Practice
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="HTTPDIR IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-httpdir-lc-nottingham-2026-09-08/">
+                        httpdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-secdir-lc-salowey-2026-09-11/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="ARTART IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-artart-lc-faltstrom-2026-09-06/">
+                        artart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-genart-lc-sarikaya-2026-09-09/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-opsdir-lc-p-2026-09-08/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="TSVART IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-tsvart-lc-westerlund-2026-09-02/">
+                        tsvart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-sidrops-publication-server-bcp"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-sidrops-publication-server-bcp">Awaiting Reference Checker, formatting</a>
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Best Current Practice
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="HTTPDIR IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-httpdir-lc-nottingham-2026-09-08/">
+                        httpdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-secdir-lc-salowey-2026-09-11/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="ARTART IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-artart-lc-faltstrom-2026-09-06/">
+                        artart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-genart-lc-sarikaya-2026-09-09/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-opsdir-lc-p-2026-09-08/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="TSVART IETF Last Call review of draft-ietf-sidrops-publication-server-bcp-10: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-publication-server-bcp-10-tsvart-lc-westerlund-2026-09-02/">
+                        tsvart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-sidrops-publication-server-bcp/</guid>
+      
+    </item>
+    
+    <item>
+      <title><![CDATA[Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-enhanced-vpn-vtn-id"></div>
+    
+        AD Evaluation::AD Followup
+        
+        
+        
+        
+            
+        
         
         
             
@@ -594,169 +957,12 @@
         Proposed Standard
         
         
-            <br>
-            Reviews:
-            
-                
-                    <span title="SECDIR Telechat review of draft-ietf-mpls-mna-ioam-17: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-17-secdir-telechat-emery-2026-11-21/">
-                        secdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="INTDIR Telechat review of draft-ietf-mpls-mna-ioam-17: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-17-intdir-telechat-iurman-2026-11-24/">
-                        intdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="TSVART Telechat review of draft-ietf-mpls-mna-ioam-16: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-16-tsvart-telechat-touch-2026-11-12/">
-                        tsvart
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="PERFMETRDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-16: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-16-perfmetrdir-lc-fioccola-2026-11-11/">
-                        perfmetrdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-15: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-15-rtgdir-lc-andersson-2026-10-27/">
-                        rtgdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-15: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-15-opsdir-lc-jiang-2026-10-31/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-14: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-14-secdir-lc-emery-2026-10-29/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="TSVART IETF Last Call review of draft-ietf-mpls-mna-ioam-14: Not Ready" class="badge rounded-pill text-bg-danger">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-14-tsvart-lc-touch-2026-10-19/">
-                        tsvart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR Early review of draft-ietf-mpls-mna-ioam-11: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-11-opsdir-early-jiang-2026-08-25/">
-                        opsdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR Early review of draft-ietf-mpls-mna-ioam-09: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-09-rtgdir-early-bocci-2026-08-03/">
-                        rtgdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="PERFMETRDIR Early review of draft-ietf-mpls-mna-ioam-07: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-07-perfmetrdir-early-fioccola-2026-07-28/">
-                        perfmetrdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-10-26" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-mpls-mna-ioam/reviewrequest/25128/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR Early review of draft-mb-mpls-ioam-dex-06: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-mb-mpls-ioam-dex-06-rtgdir-early-andersson-2024-06-17/">
-                        rtgdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-            <br>
-            <span title="Part of mpls milestone: Publication request for Supporting In Situ Operations, Administration and Maintenance Using MPLS Network Actions" class="milestone">Feb 2026</span>
         
         
             <br>
             Action Holder:
             
-                <span><a title="Responsible AD" href="/person/james.n.guichard@futurewei.com">Jim Guichard</a> <a href="mailto:james.n.guichard%40futurewei.com" aria-label="Compose email to james.n.guichard@futurewei.com" title="Compose email to james.n.guichard@futurewei.com">
+                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
                 <i class="bi bi-envelope"></i></a></span>
             
         
@@ -764,9 +970,9 @@
     
 ]]></description>
       <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mpls-mna-ioam"></div>
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-enhanced-vpn-vtn-id"></div>
     
-        Approved-announcement to be sent::AD Followup
+        AD Evaluation::AD Followup
         
         
         
@@ -774,8 +980,407 @@
             
         
         
+        
+            
+        
+        
             <br>
-            IESG telechat: 2026-12-03
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</guid>
+      
+    </item>
+    
+    <item>
+      <title><![CDATA[Secure Asset Transfer (SAT) Use Cases]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-satp-usecases/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-satp-usecases"></div>
+    
+        Waiting for AD Go-Ahead
+        
+        <span class="badge rounded-pill text-bg-danger" title="In state for 59 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 59</span>
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Informational
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-satp-usecases-10: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-usecases-10-opsdir-lc-voyer-2026-09-30/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-satp-usecases-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-usecases-10-genart-lc-halpern-2026-09-24/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="DNSDIR IETF Last Call review of draft-ietf-satp-usecases-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-usecases-10-dnsdir-lc-lemon-2026-10-06/">
+                        dnsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-10-07" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-satp-usecases/reviewrequest/25023/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of satp milestone: SATP Use-Cases document approved by IETF for publication" class="milestone">Nov 2026</span>
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/andy@hxr.us">Andy Newton</a> <a href="mailto:andy%40hxr.us" aria-label="Compose email to andy@hxr.us" title="Compose email to andy@hxr.us">
+                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 59 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 59</span>
+            
+        
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-satp-usecases"></div>
+    
+        Waiting for AD Go-Ahead
+        
+        <span class="badge rounded-pill text-bg-danger" title="In state for 59 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 59</span>
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Informational
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-satp-usecases-10: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-usecases-10-opsdir-lc-voyer-2026-09-30/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-satp-usecases-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-usecases-10-genart-lc-halpern-2026-09-24/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="DNSDIR IETF Last Call review of draft-ietf-satp-usecases-10: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-usecases-10-dnsdir-lc-lemon-2026-10-06/">
+                        dnsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-10-07" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-satp-usecases/reviewrequest/25023/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of satp milestone: SATP Use-Cases document approved by IETF for publication" class="milestone">Nov 2026</span>
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/andy@hxr.us">Andy Newton</a> <a href="mailto:andy%40hxr.us" aria-label="Compose email to andy@hxr.us" title="Compose email to andy@hxr.us">
+                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 59 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 59</span>
+            
+        
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-satp-usecases/</guid>
+      
+    </item>
+    
+    <item>
+      <title><![CDATA[Key Transparency Architecture]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-keytrans-architecture/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-keytrans-architecture"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-keytrans-architecture">blocked: Author Input Required</a>
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Informational
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-keytrans-architecture-10: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-secdir-lc-eastlake-2026-10-23/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-keytrans-architecture-10: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-genart-lc-mishra-2026-11-01/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="ARTART IETF Last Call review of draft-ietf-keytrans-architecture-10: Almost Ready" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-artart-lc-yao-2026-10-12/">
+                        artart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-keytrans-architecture"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-keytrans-architecture">blocked: Author Input Required</a>
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Informational
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-keytrans-architecture-10: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-secdir-lc-eastlake-2026-10-23/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-keytrans-architecture-10: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-genart-lc-mishra-2026-11-01/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="ARTART IETF Last Call review of draft-ietf-keytrans-architecture-10: Almost Ready" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-keytrans-architecture-10-artart-lc-yao-2026-10-12/">
+                        artart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+        
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-keytrans-architecture/</guid>
+      
+    </item>
+    
+    <item>
+      <title><![CDATA[MPLS Network Actions for In Situ Operations, Administration, and Maintenance (IOAM)]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mpls-mna-ioam"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-mpls-mna-ioam">Awaiting Reference Checker, formatting</a>
+            
+        
         
         
             
@@ -922,12 +1527,180 @@
 
             
                 
-                        <span title="Incomplete, due 2026-10-26" class="badge rounded-pill text-bg-secondary">
+                    <span title="RTGDIR Early review of draft-mb-mpls-ioam-dex-06: Has Issues" class="badge rounded-pill text-bg-warning">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-mpls-mna-ioam/reviewrequest/25128/">
-                        genart
+                    <a class="text-reset text-decoration-none" href="/doc/review-mb-mpls-ioam-dex-06-rtgdir-early-andersson-2024-06-17/">
+                        rtgdir
+                        
+                            Early
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of mpls milestone: Publication request for Supporting In Situ Operations, Administration and Maintenance Using MPLS Network Actions" class="milestone">Feb 2026</span>
+        
+        
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-mpls-mna-ioam"></div>
+    
+        IESG: RFC Ed Queue
+        
+        
+        
+        
+            
+                <br>
+                RFC Editor:
+                <a href="https://queue.rfc-editor.org/#draft-ietf-mpls-mna-ioam">Awaiting Reference Checker, formatting</a>
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR Telechat review of draft-ietf-mpls-mna-ioam-17: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-17-secdir-telechat-emery-2026-11-21/">
+                        secdir
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="INTDIR Telechat review of draft-ietf-mpls-mna-ioam-17: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-17-intdir-telechat-iurman-2026-11-24/">
+                        intdir
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="TSVART Telechat review of draft-ietf-mpls-mna-ioam-16: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-16-tsvart-telechat-touch-2026-11-12/">
+                        tsvart
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="PERFMETRDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-16: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-16-perfmetrdir-lc-fioccola-2026-11-11/">
+                        perfmetrdir
                         
                             IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="RTGDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-15: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-15-rtgdir-lc-andersson-2026-10-27/">
+                        rtgdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-15: Ready" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-15-opsdir-lc-jiang-2026-10-31/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-mpls-mna-ioam-14: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-14-secdir-lc-emery-2026-10-29/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="TSVART IETF Last Call review of draft-ietf-mpls-mna-ioam-14: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-14-tsvart-lc-touch-2026-10-19/">
+                        tsvart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="OPSDIR Early review of draft-ietf-mpls-mna-ioam-11: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-11-opsdir-early-jiang-2026-08-25/">
+                        opsdir
+                        
+                            Early
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="RTGDIR Early review of draft-ietf-mpls-mna-ioam-09: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-09-rtgdir-early-bocci-2026-08-03/">
+                        rtgdir
+                        
+                            Early
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="PERFMETRDIR Early review of draft-ietf-mpls-mna-ioam-07: Has Issues" class="badge rounded-pill text-bg-warning">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-mpls-mna-ioam-07-perfmetrdir-early-fioccola-2026-07-28/">
+                        perfmetrdir
+                        
+                            Early
                         
                     </a>
                     </span>
@@ -950,13 +1723,6 @@
             <br>
             <span title="Part of mpls milestone: Publication request for Supporting In Situ Operations, Administration and Maintenance Using MPLS Network Actions" class="milestone">Feb 2026</span>
         
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/james.n.guichard@futurewei.com">Jim Guichard</a> <a href="mailto:james.n.guichard%40futurewei.com" aria-label="Compose email to james.n.guichard@futurewei.com" title="Compose email to james.n.guichard@futurewei.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
         
         
     
@@ -974,7 +1740,7 @@
     
         Approved-announcement to be sent::AD Followup
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 50 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 50</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 51 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 51</span>
         
         
             
@@ -1090,7 +1856,7 @@
     
         Approved-announcement to be sent::AD Followup
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 50 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 50</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 51 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 51</span>
         
         
             
@@ -1206,96 +1972,12 @@
     </item>
     
     <item>
-      <title><![CDATA[Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-enhanced-vpn-vtn-id"></div>
-    
-        AD Evaluation::AD Followup
-        
-        
-        
-        
-            
-        
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-enhanced-vpn-vtn-id"></div>
-    
-        AD Evaluation::AD Followup
-        
-        
-        
-        
-            
-        
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</guid>
-      
-    </item>
-    
-    <item>
       <title><![CDATA[The Resource Public Key Infrastructure (RPKI) to Router Protocol, Version 2]]></title>
       <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-8210bis/</link>
       
       <description><![CDATA[
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-sidrops-8210bis">
-<a href="/doc/draft-ietf-sidrops-8210bis/ballotpopup/1253636/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1253636" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<a href="/doc/draft-ietf-sidrops-8210bis/ballotpopup/1253636/?ballot_edit_return_point=/doc/recent/" data-bs-toggle="modal" data-bs-target="#modal-1253636" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
 <tr>
 <td class="position-yes"></td>
 <td class="position-norecord"></td>
@@ -1321,7 +2003,7 @@
 <div id="modal-1253636" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
 </div>
     
-        In Last Call (ends 2026-12-03)
+        IESG Evaluation
         
         
         
@@ -1452,7 +2134,7 @@
             Action Holder:
             
                 <span><a title="Responsible AD" href="/person/mohamed.boucadair@orange.com">Mohamed Boucadair</a> <a href="mailto:mohamed.boucadair%40orange.com" aria-label="Compose email to mohamed.boucadair@orange.com" title="Compose email to mohamed.boucadair@orange.com">
-                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 21 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 21</span>
+                <i class="bi bi-envelope"></i></a></span>
             
         
         
@@ -1460,7 +2142,7 @@
 ]]></description>
       <content:encoded><![CDATA[
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-sidrops-8210bis">
-<a href="/doc/draft-ietf-sidrops-8210bis/ballotpopup/1253636/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1253636" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<a href="/doc/draft-ietf-sidrops-8210bis/ballotpopup/1253636/?ballot_edit_return_point=/doc/recent/" data-bs-toggle="modal" data-bs-target="#modal-1253636" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
 <tr>
 <td class="position-yes"></td>
 <td class="position-norecord"></td>
@@ -1486,7 +2168,7 @@
 <div id="modal-1253636" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
 </div>
     
-        In Last Call (ends 2026-12-03)
+        IESG Evaluation
         
         
         
@@ -1617,991 +2299,13 @@
             Action Holder:
             
                 <span><a title="Responsible AD" href="/person/mohamed.boucadair@orange.com">Mohamed Boucadair</a> <a href="mailto:mohamed.boucadair%40orange.com" aria-label="Compose email to mohamed.boucadair@orange.com" title="Compose email to mohamed.boucadair@orange.com">
-                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 21 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 21</span>
+                <i class="bi bi-envelope"></i></a></span>
             
         
         
     
 ]]></content:encoded>
       <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-sidrops-8210bis/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[Automated Certificate Management Environment (ACME) DNS Labeled With ACME Account ID Challenge]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-acme-dns-account-label/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-acme-dns-account-label"></div>
-    
-        IESG: RFC Ed Queue
-        
-        
-        
-        
-            
-                <br>
-                RFC Editor:
-                <a href="https://queue.rfc-editor.org/#draft-ietf-acme-dns-account-label">blocked: Author Input Required</a>
-            
-        
-        
-            <br>
-            IESG telechat: 2026-12-03
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="DNSDIR Telechat review of draft-ietf-acme-dns-account-label-06: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-06-dnsdir-telechat-reid-2026-12-03/">
-                        dnsdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="DNSDIR Telechat review of draft-ietf-acme-dns-account-label-05: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-05-dnsdir-telechat-reid-2026-11-30/">
-                        dnsdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="ARTART IETF Last Call review of draft-ietf-acme-dns-account-label-04: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-03-artart-lc-lear-2026-10-29/">
-                        artart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-acme-dns-account-label-04: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-04-secdir-lc-kelly-2026-11-14/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="DNSDIR IETF Last Call review of draft-ietf-acme-dns-account-label-04: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-04-dnsdir-lc-gannon-2026-11-02/">
-                        dnsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-11-10" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-acme-dns-account-label/reviewrequest/25186/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-acme-dns-account-label"></div>
-    
-        IESG: RFC Ed Queue
-        
-        
-        
-        
-            
-                <br>
-                RFC Editor:
-                <a href="https://queue.rfc-editor.org/#draft-ietf-acme-dns-account-label">blocked: Author Input Required</a>
-            
-        
-        
-            <br>
-            IESG telechat: 2026-12-03
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="DNSDIR Telechat review of draft-ietf-acme-dns-account-label-06: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-06-dnsdir-telechat-reid-2026-12-03/">
-                        dnsdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="DNSDIR Telechat review of draft-ietf-acme-dns-account-label-05: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-05-dnsdir-telechat-reid-2026-11-30/">
-                        dnsdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="ARTART IETF Last Call review of draft-ietf-acme-dns-account-label-04: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-03-artart-lc-lear-2026-10-29/">
-                        artart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-acme-dns-account-label-04: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-04-secdir-lc-kelly-2026-11-14/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="DNSDIR IETF Last Call review of draft-ietf-acme-dns-account-label-04: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-acme-dns-account-label-04-dnsdir-lc-gannon-2026-11-02/">
-                        dnsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-11-10" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-acme-dns-account-label/reviewrequest/25186/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-acme-dns-account-label/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[Simple Mail Transfer Protocol]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-emailcore-rfc5321bis/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-emailcore-rfc5321bis"></div>
-    
-        IESG: RFC Ed Queue
-        
-        <span class="badge rounded-pill text-bg-danger" title="In state for 583 days; goal is &lt;60 days."><i class="bi bi-clock-fill"></i> 583</span>
-        
-        
-            
-                <br>
-                RFC Editor:
-                <a href="https://queue.rfc-editor.org/#draft-ietf-emailcore-rfc5321bis">Awaiting Reference Checker, formatting</a>
-            
-        
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Internet Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-42: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-42-secdir-lc-eastlake-2025-04-04/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR Telechat review of draft-ietf-emailcore-rfc5321bis-38: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-38-secdir-telechat-eastlake-2025-01-10/">
-                        secdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-emailcore-rfc5321bis-35: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-35-genart-lc-gurbani-2024-11-27/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-32: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-32-opsdir-lc-wicinski-2024-10-25/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="DNSDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-31: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-31-dnsdir-lc-lemon-2024-10-15/">
-                        dnsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-31: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-31-secdir-lc-eastlake-2024-10-11/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-            <br>
-            <span title="Part of emailcore milestone: Submit RFC5321bis to the IESG for publication at Internet Standard" class="milestone">Jul 2024</span>
-        
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-emailcore-rfc5321bis"></div>
-    
-        IESG: RFC Ed Queue
-        
-        <span class="badge rounded-pill text-bg-danger" title="In state for 583 days; goal is &lt;60 days."><i class="bi bi-clock-fill"></i> 583</span>
-        
-        
-            
-                <br>
-                RFC Editor:
-                <a href="https://queue.rfc-editor.org/#draft-ietf-emailcore-rfc5321bis">Awaiting Reference Checker, formatting</a>
-            
-        
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Internet Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-42: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-42-secdir-lc-eastlake-2025-04-04/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR Telechat review of draft-ietf-emailcore-rfc5321bis-38: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-38-secdir-telechat-eastlake-2025-01-10/">
-                        secdir
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-emailcore-rfc5321bis-35: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-35-genart-lc-gurbani-2024-11-27/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-32: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-32-opsdir-lc-wicinski-2024-10-25/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="DNSDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-31: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-31-dnsdir-lc-lemon-2024-10-15/">
-                        dnsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-emailcore-rfc5321bis-31: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-emailcore-rfc5321bis-31-secdir-lc-eastlake-2024-10-11/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-            <br>
-            <span title="Part of emailcore milestone: Submit RFC5321bis to the IESG for publication at Internet Standard" class="milestone">Jul 2024</span>
-        
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-emailcore-rfc5321bis/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[Bundle Protocol Security (BPSec) COSE Context]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-dtn-bpsec-cose">
-<a href="/doc/draft-ietf-dtn-bpsec-cose/ballotpopup/1253660/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1253660" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1253660" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2027-01-07
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-dtn-bpsec-cose-20: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-dtn-bpsec-cose-20-genart-lc-knodel-2026-12-03/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-12-02" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-dtn-bpsec-cose/reviewrequest/25290/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-dtn-bpsec-cose">
-<a href="/doc/draft-ietf-dtn-bpsec-cose/ballotpopup/1253660/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1253660" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1253660" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2027-01-07
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-dtn-bpsec-cose-20: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-dtn-bpsec-cose-20-genart-lc-knodel-2026-12-03/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-12-02" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-dtn-bpsec-cose/reviewrequest/25290/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-dtn-bpsec-cose/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[A Profile for Autonomous System Provider Authorization]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-sidrops-aspa-profile">
-<a href="/doc/draft-ietf-sidrops-aspa-profile/ballotpopup/1253606/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1253606" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1253606" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2026-12-17
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-sidrops-aspa-profile-31: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-31-secdir-lc-salz-2026-11-30/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-sidrops-aspa-profile-31: Serious Issues" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-31-opsdir-lc-combes-2026-11-30/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="ARTART Early review of draft-ietf-sidrops-aspa-profile-27: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-27-artart-early-brown-2026-07-15/">
-                        artart
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART Early review of draft-ietf-sidrops-aspa-profile-27: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-27-genart-early-yee-2026-07-19/">
-                        genart
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="BGPDIR Early review of draft-ietf-sidrops-aspa-profile-27: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-27-bgpdir-early-sangli-2026-07-14/">
-                        bgpdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR Early review of draft-ietf-sidrops-aspa-profile-26: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-26-secdir-early-salz-2026-06-08/">
-                        secdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-12-01" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-sidrops-aspa-profile/reviewrequest/25292/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-            <br>
-            <span title="Part of sidrops milestone: Submit draft-ietf-sidrops-aspa-profile to the IESG for publication" class="milestone">Mar 2026</span>
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/mohamed.boucadair@orange.com">Mohamed Boucadair</a> <a href="mailto:mohamed.boucadair%40orange.com" aria-label="Compose email to mohamed.boucadair@orange.com" title="Compose email to mohamed.boucadair@orange.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-sidrops-aspa-profile">
-<a href="/doc/draft-ietf-sidrops-aspa-profile/ballotpopup/1253606/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1253606" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1253606" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2026-12-17
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-sidrops-aspa-profile-31: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-31-secdir-lc-salz-2026-11-30/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-sidrops-aspa-profile-31: Serious Issues" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-31-opsdir-lc-combes-2026-11-30/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="ARTART Early review of draft-ietf-sidrops-aspa-profile-27: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-27-artart-early-brown-2026-07-15/">
-                        artart
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART Early review of draft-ietf-sidrops-aspa-profile-27: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-27-genart-early-yee-2026-07-19/">
-                        genart
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="BGPDIR Early review of draft-ietf-sidrops-aspa-profile-27: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-27-bgpdir-early-sangli-2026-07-14/">
-                        bgpdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR Early review of draft-ietf-sidrops-aspa-profile-26: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-sidrops-aspa-profile-26-secdir-early-salz-2026-06-08/">
-                        secdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-12-01" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-sidrops-aspa-profile/reviewrequest/25292/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-            <br>
-            <span title="Part of sidrops milestone: Submit draft-ietf-sidrops-aspa-profile to the IESG for publication" class="milestone">Mar 2026</span>
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/mohamed.boucadair@orange.com">Mohamed Boucadair</a> <a href="mailto:mohamed.boucadair%40orange.com" aria-label="Compose email to mohamed.boucadair@orange.com" title="Compose email to mohamed.boucadair@orange.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-sidrops-aspa-profile/</guid>
       
     </item>
     
