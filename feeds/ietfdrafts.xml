@@ -7,7 +7,253 @@
     <link>https://datatracker.ietf.org/doc/recent</link>
     <atom:link href="https://ebiebievidence.github.io/feeds/feeds/ietfdrafts.xml" rel="self"/>
     <description><![CDATA[IETF Internet Drafts]]></description>
-    <lastBuildDate>Sun, 13 Dec 2026 13:25:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:59:49 +0000</lastBuildDate>
+    
+    <item>
+      <title><![CDATA[SLH-DSA for JOSE and COSE]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-cose-sphincs-plus">
+<a href="/doc/draft-ietf-cose-sphincs-plus/ballotpopup/1249759/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1249759" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<tr>
+<td class="position-discuss"></td>
+<td class="position-yes"></td>
+<td class="position-noobj"></td>
+<td class="position-noobj"></td>
+<td class="position-noobj"></td>
+</tr>
+<tr>
+<td class="position-noobj"></td>
+<td class="position-noobj"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+</tr>
+<tr>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-empty"></td>
+</tr>
+</tbody></table>
+<div id="modal-1249759" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
+</div>
+    
+        IESG Evaluation
+        
+        
+        
+        
+            
+        
+        
+            <br>
+            IESG telechat: 2026-12-17
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="ARTART Telechat review of draft-ietf-cose-sphincs-plus-11: Almost Ready" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-cose-sphincs-plus-11-artart-telechat-housley-2026-12-10/">
+                        artart
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-cose-sphincs-plus-11: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-cose-sphincs-plus-11-opsdir-lc-p-2026-12-02/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-12-03" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-cose-sphincs-plus/reviewrequest/25337/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-12-03" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-cose-sphincs-plus/reviewrequest/25326/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of cose milestone: One or more documents describing the proper use of algorithms." class="milestone">Jan 2026</span>
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/stndrds-inacio@andrew.cmu.edu">Christopher Inacio</a> <a href="mailto:stndrds-inacio%40andrew.cmu.edu" aria-label="Compose email to stndrds-inacio@andrew.cmu.edu" title="Compose email to stndrds-inacio@andrew.cmu.edu">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-cose-sphincs-plus">
+<a href="/doc/draft-ietf-cose-sphincs-plus/ballotpopup/1249759/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1249759" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
+<tr>
+<td class="position-discuss"></td>
+<td class="position-yes"></td>
+<td class="position-noobj"></td>
+<td class="position-noobj"></td>
+<td class="position-noobj"></td>
+</tr>
+<tr>
+<td class="position-noobj"></td>
+<td class="position-noobj"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+</tr>
+<tr>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-norecord"></td>
+<td class="position-empty"></td>
+</tr>
+</tbody></table>
+<div id="modal-1249759" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
+</div>
+    
+        IESG Evaluation
+        
+        
+        
+        
+            
+        
+        
+            <br>
+            IESG telechat: 2026-12-17
+        
+        
+            
+        
+        
+            <br>
+            
+                Submitted to IESG for Publication
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="ARTART Telechat review of draft-ietf-cose-sphincs-plus-11: Almost Ready" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-cose-sphincs-plus-11-artart-telechat-housley-2026-12-10/">
+                        artart
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="OPSDIR IETF Last Call review of draft-ietf-cose-sphincs-plus-11: Has Nits" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-cose-sphincs-plus-11-opsdir-lc-p-2026-12-02/">
+                        opsdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-12-03" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-cose-sphincs-plus/reviewrequest/25337/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                        <span title="Incomplete, due 2026-12-03" class="badge rounded-pill text-bg-secondary">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-cose-sphincs-plus/reviewrequest/25326/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of cose milestone: One or more documents describing the proper use of algorithms." class="milestone">Jan 2026</span>
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/stndrds-inacio@andrew.cmu.edu">Christopher Inacio</a> <a href="mailto:stndrds-inacio%40andrew.cmu.edu" aria-label="Compose email to stndrds-inacio@andrew.cmu.edu" title="Compose email to stndrds-inacio@andrew.cmu.edu">
+                <i class="bi bi-envelope"></i></a></span>
+            
+        
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-cose-sphincs-plus/</guid>
+      
+    </item>
     
     <item>
       <title><![CDATA[Matroska Media Container Codec Specifications]]></title>
@@ -213,8 +459,8 @@
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-privacypass-batched-tokens">
 <a href="/doc/draft-ietf-privacypass-batched-tokens/ballotpopup/1244221/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1244221" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
 <tr>
-<td class="position-discuss"></td>
 <td class="position-yes"></td>
+<td class="position-noobj"></td>
 <td class="position-noobj"></td>
 <td class="position-noobj"></td>
 <td class="position-noobj"></td>
@@ -360,8 +606,8 @@
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-privacypass-batched-tokens">
 <a href="/doc/draft-ietf-privacypass-batched-tokens/ballotpopup/1244221/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1244221" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
 <tr>
-<td class="position-discuss"></td>
 <td class="position-yes"></td>
+<td class="position-noobj"></td>
 <td class="position-noobj"></td>
 <td class="position-noobj"></td>
 <td class="position-noobj"></td>
@@ -876,7 +1122,7 @@
     
         Approved-announcement to be sent::AD Followup
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 59 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 59</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 60 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 60</span>
         
         
             
@@ -992,7 +1238,7 @@
     
         Approved-announcement to be sent::AD Followup
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 59 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 59</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 60 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 60</span>
         
         
             
@@ -1353,24 +1599,24 @@
             Reviews:
             
                 
-                    <span title="YANGDOCTORS Early review of draft-ietf-schc-8824-update-08: Not Ready" class="badge rounded-pill text-bg-danger">
+                    <span title="GENART IETF Last Call review of draft-ietf-schc-8824-update-11: Almost Ready" class="badge rounded-pill text-bg-info">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-schc-8824-update-08-yangdoctors-early-dhody-2026-06-29/">
-                        yangdoctors
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-schc-8824-update-11-genart-lc-holmberg-2026-12-14/">
+                        genart
                         
-                            Early
+                            IETF Last Call
                         
                     </a>
                     </span>
 
             
                 
-                        <span title="Incomplete, due 2026-12-23" class="badge rounded-pill text-bg-secondary">
+                    <span title="YANGDOCTORS Early review of draft-ietf-schc-8824-update-08: Not Ready" class="badge rounded-pill text-bg-danger">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-schc-8824-update/reviewrequest/25533/">
-                        genart
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-schc-8824-update-08-yangdoctors-early-dhody-2026-06-29/">
+                        yangdoctors
                         
-                            IETF Last Call
+                            Early
                         
                     </a>
                     </span>
@@ -1431,24 +1677,24 @@
             Reviews:
             
                 
-                    <span title="YANGDOCTORS Early review of draft-ietf-schc-8824-update-08: Not Ready" class="badge rounded-pill text-bg-danger">
+                    <span title="GENART IETF Last Call review of draft-ietf-schc-8824-update-11: Almost Ready" class="badge rounded-pill text-bg-info">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-schc-8824-update-08-yangdoctors-early-dhody-2026-06-29/">
-                        yangdoctors
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-schc-8824-update-11-genart-lc-holmberg-2026-12-14/">
+                        genart
                         
-                            Early
+                            IETF Last Call
                         
                     </a>
                     </span>
 
             
                 
-                        <span title="Incomplete, due 2026-12-23" class="badge rounded-pill text-bg-secondary">
+                    <span title="YANGDOCTORS Early review of draft-ietf-schc-8824-update-08: Not Ready" class="badge rounded-pill text-bg-danger">
                     
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-schc-8824-update/reviewrequest/25533/">
-                        genart
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-schc-8824-update-08-yangdoctors-early-dhody-2026-06-29/">
+                        yangdoctors
                         
-                            IETF Last Call
+                            Early
                         
                     </a>
                     </span>
@@ -1984,390 +2230,6 @@
     
 ]]></content:encoded>
       <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-netconf-notif-envelope/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[YANG Notification Transport Capabilities]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-netconf-yp-transport-capabilities/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-netconf-yp-transport-capabilities">
-<a href="/doc/draft-ietf-netconf-yp-transport-capabilities/ballotpopup/1254867/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1254867" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-discuss"></td>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1254867" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2027-01-07
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="TSVART IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-07: Almost Ready" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-07-tsvart-lc-black-2026-09-04/">
-                        tsvart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-07: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-07-secdir-lc-huitema-2026-08-27/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-07: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-07-genart-lc-hares-2026-10-08/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-06: Not Ready" class="badge rounded-pill text-bg-danger">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-06-secdir-lc-huitema-2026-08-07/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-05: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-05-opsdir-lc-min-2025-10-16/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="TSVART IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-05: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-05-tsvart-lc-pauly-2025-10-09/">
-                        tsvart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="YANGDOCTORS IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-05: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-05-yangdoctors-lc-lindblad-2025-10-22/">
-                        yangdoctors
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR Early review of draft-ietf-netconf-yp-transport-capabilities-03: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-01-opsdir-early-min-2025-04-23/">
-                        opsdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="YANGDOCTORS Early review of draft-ietf-netconf-yp-transport-capabilities-01: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-01-yangdoctors-early-lindblad-2025-04-21/">
-                        yangdoctors
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2027-01-05" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-netconf-yp-transport-capabilities/reviewrequest/25486/">
-                        secdir
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/mjethanandani@gmail.com">Mahesh Jethanandani</a> <a href="mailto:mjethanandani%40gmail.com" aria-label="Compose email to mjethanandani@gmail.com" title="Compose email to mjethanandani@gmail.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-netconf-yp-transport-capabilities">
-<a href="/doc/draft-ietf-netconf-yp-transport-capabilities/ballotpopup/1254867/?ballot_edit_return_point=/doc/recent" data-bs-toggle="modal" data-bs-target="#modal-1254867" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-discuss"></td>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1254867" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2027-01-07
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="TSVART IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-07: Almost Ready" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-07-tsvart-lc-black-2026-09-04/">
-                        tsvart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-07: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-07-secdir-lc-huitema-2026-08-27/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-07: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-07-genart-lc-hares-2026-10-08/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="SECDIR IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-06: Not Ready" class="badge rounded-pill text-bg-danger">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-06-secdir-lc-huitema-2026-08-07/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-05: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-05-opsdir-lc-min-2025-10-16/">
-                        opsdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="TSVART IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-05: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-05-tsvart-lc-pauly-2025-10-09/">
-                        tsvart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="YANGDOCTORS IETF Last Call review of draft-ietf-netconf-yp-transport-capabilities-05: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-05-yangdoctors-lc-lindblad-2025-10-22/">
-                        yangdoctors
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="OPSDIR Early review of draft-ietf-netconf-yp-transport-capabilities-03: Ready" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-01-opsdir-early-min-2025-04-23/">
-                        opsdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="YANGDOCTORS Early review of draft-ietf-netconf-yp-transport-capabilities-01: Ready with Issues" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-netconf-yp-transport-capabilities-01-yangdoctors-early-lindblad-2025-04-21/">
-                        yangdoctors
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2027-01-05" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-netconf-yp-transport-capabilities/reviewrequest/25486/">
-                        secdir
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/mjethanandani@gmail.com">Mahesh Jethanandani</a> <a href="mailto:mjethanandani%40gmail.com" aria-label="Compose email to mjethanandani@gmail.com" title="Compose email to mjethanandani@gmail.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-netconf-yp-transport-capabilities/</guid>
       
     </item>
     
