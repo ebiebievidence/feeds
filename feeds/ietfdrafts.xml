@@ -7,7 +7,231 @@
     <link>https://datatracker.ietf.org/doc/recent</link>
     <atom:link href="https://ebiebievidence.github.io/feeds/feeds/ietfdrafts.xml" rel="self"/>
     <description><![CDATA[IETF Internet Drafts]]></description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:15:50 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:50:19 +0000</lastBuildDate>
+    
+    <item>
+      <title><![CDATA[Secure Asset Transfer Protocol (SATP) Core]]></title>
+      <link>https://datatracker.ietf.org/doc/draft-ietf-satp-core/</link>
+      
+      <description><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-satp-core"></div>
+    
+        Waiting for AD Go-Ahead
+        
+        <span class="badge rounded-pill text-bg-danger" title="In state for 83 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 83</span>
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Waiting for WG Chair Go-Ahead
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-satp-core-17: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-secdir-lc-mihalcea-2026-10-16/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-satp-core-17: On the Right Track" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-genart-lc-halpern-2026-10-05/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="TSVART IETF Last Call review of draft-ietf-satp-core-17: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-tsvart-lc-rose-2026-10-04/">
+                        tsvart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="ARTART IETF Last Call review of draft-ietf-satp-core-17: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-artart-lc-thompson-2026-10-21/">
+                        artart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="HTTPDIR Early review of draft-ietf-satp-core-00: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-00-httpdir-early-pardue-2023-04-28/">
+                        httpdir
+                        
+                            Early
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of satp milestone: ATP Asset Transfer Protocol document approved by IETF for publication" class="milestone">Nov 2026</span>
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/andy@hxr.us">Andy Newton</a> <a href="mailto:andy%40hxr.us" aria-label="Compose email to andy@hxr.us" title="Compose email to andy@hxr.us">
+                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 83 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 83</span>
+            
+        
+        
+            <br>
+            <span class="badge rounded-pill text-bg-warning">Unexpected WG state</span>
+        
+    
+]]></description>
+      <content:encoded><![CDATA[
+    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-satp-core"></div>
+    
+        Waiting for AD Go-Ahead
+        
+        <span class="badge rounded-pill text-bg-danger" title="In state for 83 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 83</span>
+        
+        
+            
+        
+        
+        
+            
+        
+        
+            <br>
+            
+                Waiting for WG Chair Go-Ahead
+                
+                    :
+                
+            
+        
+        Proposed Standard
+        
+        
+            <br>
+            Reviews:
+            
+                
+                    <span title="SECDIR IETF Last Call review of draft-ietf-satp-core-17: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-secdir-lc-mihalcea-2026-10-16/">
+                        secdir
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="GENART IETF Last Call review of draft-ietf-satp-core-17: On the Right Track" class="badge rounded-pill text-bg-info">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-genart-lc-halpern-2026-10-05/">
+                        genart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="TSVART IETF Last Call review of draft-ietf-satp-core-17: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-tsvart-lc-rose-2026-10-04/">
+                        tsvart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="ARTART IETF Last Call review of draft-ietf-satp-core-17: Ready with Issues" class="badge rounded-pill text-bg-success">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-17-artart-lc-thompson-2026-10-21/">
+                        artart
+                        
+                            IETF Last Call
+                        
+                    </a>
+                    </span>
+
+            
+                
+                    <span title="HTTPDIR Early review of draft-ietf-satp-core-00: Not Ready" class="badge rounded-pill text-bg-danger">
+                    
+                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-satp-core-00-httpdir-early-pardue-2023-04-28/">
+                        httpdir
+                        
+                            Early
+                        
+                    </a>
+                    </span>
+
+            
+        
+        
+            <br>
+            <span title="Part of satp milestone: ATP Asset Transfer Protocol document approved by IETF for publication" class="milestone">Nov 2026</span>
+        
+        
+            <br>
+            Action Holder:
+            
+                <span><a title="Responsible AD" href="/person/andy@hxr.us">Andy Newton</a> <a href="mailto:andy%40hxr.us" aria-label="Compose email to andy@hxr.us" title="Compose email to andy@hxr.us">
+                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 83 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 83</span>
+            
+        
+        
+            <br>
+            <span class="badge rounded-pill text-bg-warning">Unexpected WG state</span>
+        
+    
+]]></content:encoded>
+      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-satp-core/</guid>
+      
+    </item>
     
     <item>
       <title><![CDATA[A YANG Data Model for IPv6 Neighbor Discovery]]></title>
@@ -16,9 +240,9 @@
       <description><![CDATA[
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-ipv6-neighbor-discovery-yang"></div>
     
-        Approved-announcement to be sent::AD Followup
+        Approved-announcement sent
         
-        <span class="badge rounded-pill text-bg-warning" title="In state for 27 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 27</span>
+        
         
         
             
@@ -124,13 +348,6 @@
             
         
         
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 27 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 27</span>
-            
         
         
     
@@ -138,9 +355,9 @@
       <content:encoded><![CDATA[
     <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-ipv6-neighbor-discovery-yang"></div>
     
-        Approved-announcement to be sent::AD Followup
+        Approved-announcement sent
         
-        <span class="badge rounded-pill text-bg-warning" title="In state for 27 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 27</span>
+        
         
         
             
@@ -246,13 +463,6 @@
             
         
         
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 27 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 27</span>
-            
         
         
     
@@ -270,7 +480,7 @@
     
         AD Evaluation::AD Followup
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 57 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 57</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 58 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 58</span>
         
         
             
@@ -363,7 +573,7 @@
     
         AD Evaluation::AD Followup
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 57 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 57</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 58 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 58</span>
         
         
             
@@ -464,7 +674,7 @@
     
         AD Evaluation
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 38 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 38</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 39 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 39</span>
         
         
             
@@ -491,7 +701,7 @@
             Action Holder:
             
                 <span><a title="Responsible AD" href="/person/stndrds-inacio@andrew.cmu.edu">Christopher Inacio</a> <a href="mailto:stndrds-inacio%40andrew.cmu.edu" aria-label="Compose email to stndrds-inacio@andrew.cmu.edu" title="Compose email to stndrds-inacio@andrew.cmu.edu">
-                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 38 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 38</span>
+                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 39 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 39</span>
             
         
         
@@ -502,7 +712,7 @@
     
         AD Evaluation
         
-        <span class="badge rounded-pill text-bg-danger" title="In state for 38 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 38</span>
+        <span class="badge rounded-pill text-bg-danger" title="In state for 39 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 39</span>
         
         
             
@@ -529,373 +739,13 @@
             Action Holder:
             
                 <span><a title="Responsible AD" href="/person/stndrds-inacio@andrew.cmu.edu">Christopher Inacio</a> <a href="mailto:stndrds-inacio%40andrew.cmu.edu" aria-label="Compose email to stndrds-inacio@andrew.cmu.edu" title="Compose email to stndrds-inacio@andrew.cmu.edu">
-                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 38 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 38</span>
+                <i class="bi bi-envelope"></i></a></span> <span class="badge rounded-pill text-bg-danger" title="In state for 39 days; goal is &lt;20 days."><i class="bi bi-clock-fill"></i> 39</span>
             
         
         
     
 ]]></content:encoded>
       <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-lake-edhoc-grease/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[Path Computation Element Communication Protocol (PCEP) Extension for SR-MPLS Entropy Label Positions]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-pce-entropy-label-position"></div>
-    
-        AD Evaluation::AD Followup
-        
-        <span class="badge rounded-pill text-bg-warning" title="In state for 15 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 15</span>
-        
-        
-            
-        
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="OPSDIR Early review of draft-ietf-pce-entropy-label-position-07: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-pce-entropy-label-position-07-opsdir-early-wu-2026-09-29/">
-                        opsdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR Early review of draft-ietf-pce-entropy-label-position-07: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-pce-entropy-label-position-07-rtgdir-early-venaas-2026-10-06/">
-                        rtgdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/ketant.ietf@gmail.com">Ketan Talaulikar</a> <a href="mailto:ketant.ietf%40gmail.com" aria-label="Compose email to ketant.ietf@gmail.com" title="Compose email to ketant.ietf@gmail.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-pce-entropy-label-position"></div>
-    
-        AD Evaluation::AD Followup
-        
-        <span class="badge rounded-pill text-bg-warning" title="In state for 15 days; goal is &lt;14 days."><i class="bi bi-clock-fill"></i> 15</span>
-        
-        
-            
-        
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="OPSDIR Early review of draft-ietf-pce-entropy-label-position-07: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-pce-entropy-label-position-07-opsdir-early-wu-2026-09-29/">
-                        opsdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR Early review of draft-ietf-pce-entropy-label-position-07: Has Issues" class="badge rounded-pill text-bg-warning">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-pce-entropy-label-position-07-rtgdir-early-venaas-2026-10-06/">
-                        rtgdir
-                        
-                            Early
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/ketant.ietf@gmail.com">Ketan Talaulikar</a> <a href="mailto:ketant.ietf%40gmail.com" aria-label="Compose email to ketant.ietf@gmail.com" title="Compose email to ketant.ietf@gmail.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-pce-entropy-label-position/</guid>
-      
-    </item>
-    
-    <item>
-      <title><![CDATA[Carrying Network Attribute Context Information in IPv6 Extension Headers and its Applicability to Network Resource Partitions]]></title>
-      <link>https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</link>
-      
-      <description><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-enhanced-vpn-vtn-id">
-<a href="/doc/draft-ietf-6man-enhanced-vpn-vtn-id/ballotpopup/1259662/?ballot_edit_return_point=%2Fdoc%2Frecent" data-bs-toggle="modal" data-bs-target="#modal-1259662" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1259662" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2027-01-21
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-6man-enhanced-vpn-vtn-id-24: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-6man-enhanced-vpn-vtn-id-24-genart-lc-nandakumar-2026-12-25/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR IETF Last Call review of draft-ietf-6man-enhanced-vpn-vtn-id-21: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-6man-enhanced-vpn-vtn-id-21-rtgdir-lc-dunbar-2026-12-09/">
-                        rtgdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-12-21" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-6man-enhanced-vpn-vtn-id/reviewrequest/25487/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></description>
-      <content:encoded><![CDATA[
-    <div class="float-end ms-1 mb-1" id="ballot-icon-draft-ietf-6man-enhanced-vpn-vtn-id">
-<a href="/doc/draft-ietf-6man-enhanced-vpn-vtn-id/ballotpopup/1259662/?ballot_edit_return_point=%2Fdoc%2Frecent" data-bs-toggle="modal" data-bs-target="#modal-1259662" aria-label="IESG positions" title="IESG positions (click to show more)" class="ballot-icon"></a><table><tbody>
-<tr>
-<td class="position-yes"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-</tr>
-<tr>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-norecord"></td>
-<td class="position-empty"></td>
-</tr>
-</tbody></table>
-<div id="modal-1259662" class="modal fade" tabindex="-1" role="dialog" aria-hidden="true"><div class="modal-dialog modal-dialog-scrollable modal-xl modal-fullscreen-lg-down"><div class="modal-content"></div></div></div>
-</div>
-    
-        IESG Evaluation
-        
-        
-        
-        
-            
-        
-        
-            <br>
-            IESG telechat: 2027-01-21
-        
-        
-            
-        
-        
-            <br>
-            
-                Submitted to IESG for Publication
-                
-                    :
-                
-            
-        
-        Proposed Standard
-        
-        
-            <br>
-            Reviews:
-            
-                
-                    <span title="GENART IETF Last Call review of draft-ietf-6man-enhanced-vpn-vtn-id-24: Ready with Nits" class="badge rounded-pill text-bg-success">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-6man-enhanced-vpn-vtn-id-24-genart-lc-nandakumar-2026-12-25/">
-                        genart
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                    <span title="RTGDIR IETF Last Call review of draft-ietf-6man-enhanced-vpn-vtn-id-21: Has Nits" class="badge rounded-pill text-bg-info">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/review-ietf-6man-enhanced-vpn-vtn-id-21-rtgdir-lc-dunbar-2026-12-09/">
-                        rtgdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-                
-                        <span title="Incomplete, due 2026-12-21" class="badge rounded-pill text-bg-secondary">
-                    
-                    <a class="text-reset text-decoration-none" href="/doc/draft-ietf-6man-enhanced-vpn-vtn-id/reviewrequest/25487/">
-                        secdir
-                        
-                            IETF Last Call
-                        
-                    </a>
-                    </span>
-
-            
-        
-        
-        
-            <br>
-            Action Holder:
-            
-                <span><a title="Responsible AD" href="/person/evyncke@cisco.com">Éric Vyncke</a> <a href="mailto:evyncke%40cisco.com" aria-label="Compose email to evyncke@cisco.com" title="Compose email to evyncke@cisco.com">
-                <i class="bi bi-envelope"></i></a></span>
-            
-        
-        
-    
-]]></content:encoded>
-      <guid isPermaLink="true">https://datatracker.ietf.org/doc/draft-ietf-6man-enhanced-vpn-vtn-id/</guid>
       
     </item>
     
